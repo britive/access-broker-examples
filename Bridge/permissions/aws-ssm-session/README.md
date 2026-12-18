@@ -8,7 +8,8 @@ SSH or RDP port is needed.
 Bridge opens the Session Manager session with its own AWS credentials, so the user holds no AWS
 credential. The control is the Bridge checkout: check-in deletes it and ends the session.
 
-Journey: <https://learn.britive.com/integrations/compute/windows/session-manager-through-bridge/>
+Journeys: <https://learn.britive.com/integrations/compute/linux/session-manager-through-bridge/> (Linux),
+<https://learn.britive.com/integrations/compute/windows/session-manager-through-bridge/> (Windows)
 
 ## Requirements
 
